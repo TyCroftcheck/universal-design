@@ -1,3 +1,4 @@
+
 *,
 *:before,
 *:after {
@@ -7,10 +8,10 @@
 }
 
 body {
-    background: yellow;
+    background: darkgreen;
     font-family: "Outfit", sans-serif;
     font-size: 15px;
-    color: white
+    color: white;
 }
 
 h1,
@@ -35,8 +36,8 @@ nav,
 main,
 aside,
 footer {
-    padding: 2em;
-    border: 1px solid black;
+    padding: 1em;
+    border: 2px solid black;
 }
 
 header,
@@ -44,33 +45,59 @@ footer {
     text-align: center;
 }
 
+/* PAGE LAYOUT */
+
 .container {
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 1em auto;
     background: rgb(175, 222, 176);
     display: grid;
-    width: 100vw;
-    height: 100vh;
-    grid-template-columns: 
-    1fr 2fr 1fr;
+    width: 100%;
+    min-height: 100vh;
+
+    grid-template-columns: 1fr 1fr;
+
     grid-template-areas:
-    "heady   heady   heady"
-    "navvy   navvy   navvy"
-    "aside1  mainy   aside2"
-    "aside1  mainy   aside2"
-    "aside1  mainy   aside2"
-    "footy   footy   footy";
+        "heady heady"
+        "navvy navvy"
+        "mainy mainy"
+        "aside1 aside2"
+        "footy footy";
 }
 
-header {grid-area: heady; background: #C86CEF;}
-nav {grid-area: navvy; background: #627B0E;}
-main {grid-area: mainy; background: #073730;}
-#aside1 {grid-area: aside1; background: #D74527;}
-#aside2 {grid-area: aside2; background: #661CF1;}
-footer {grid-area: footy; background: #543D1C;}
+/* GRID AREAS */
 
+header {
+    grid-area: heady;
+    background: #C86CEF;
+}
 
-/* color pallet 
+nav {
+    grid-area: navvy;
+    background: #627B0E;
+}
+
+main {
+    grid-area: mainy;
+    background: #073730;
+}
+
+#aside1 {
+    grid-area: aside1;
+    background: #D74527;
+}
+
+#aside2 {
+    grid-area: aside2;
+    background: #661CF1;
+}
+
+footer {
+    grid-area: footy;
+    background: #543D1C;
+}
+
+/* COLOR PALETTE
 #C86CEF Purple
 #661CF1 Blue
 #543D1C Brown
@@ -78,6 +105,8 @@ footer {grid-area: footy; background: #543D1C;}
 #627B0E Green
 #073730 Dark Green
 */
+
+/* NAVIGATION */
 
 nav ul {
     display: flex;
@@ -87,47 +116,55 @@ nav ul {
 
 nav ul li {
     list-style: none;
+    color: white;
 }
 
-@media screen 
+/* TABLET LAYOUT */
+
+@media screen
     and (min-width: 641px)
     and (max-width: 900px) {
+
     .container {
-    grid-template-columns: 
-        1fr 1fr;
-    grid-template-areas:
-        "heady   heady"
-        "navvy   navvy"
-        "mainy  mainy"
-        "aside1  aside2"
-        "footy   footy";
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-areas:
+            "heady heady"
+            "navvy navvy"
+            "mainy mainy"
+            "aside1 aside2"
+            "footy footy";
     }
+}
+
+/* MOBILE LAYOUT */
+
+@media screen
+    and (max-width: 640px) {
+
+    .container {
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "heady"
+            "navvy"
+            "mainy"
+            "aside1"
+            "aside2"
+            "footy";
     }
 
-@media screen 
-    and (max-width: 640px) {
-    .container {
-    grid-template-columns: 
-        1fr;
-    grid-template-areas:
-       "heady"
-       "mainy"
-       "aside1"
-       "aside2"
-       "navvy"
-       "footy";
-    }
-    
     nav ul {
-    flex-flow: column nowrap;
-    text-align: center;
+        flex-flow: column nowrap;
+        text-align: center;
     }
+
     nav ul li a {
         display: block;
         padding: 10px 5px;
         margin: 5px;
-        border: 1px black solid;
-        background: white;
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: white;
     }
 }
-

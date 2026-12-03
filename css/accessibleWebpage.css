@@ -65,6 +65,11 @@ h2 {
     margin: 10px;
 }
 
+h3 {
+    text-align: left;
+    margin: 10px;
+}
+
 nav {
     grid-area: navvy;
     background: #274DEA;
@@ -106,6 +111,7 @@ section {
 
 p {
     margin-bottom: 10px;
+    margin-top: 10px;
 }
 
 main ul {
