@@ -19,7 +19,7 @@ body {
     font-family: Arial, Helvetica, sans-serif, serif;
     font-size: 18px;
     background: #13176A;
-    color: #EDF2E7;
+    color: white;
     padding: 5px;
 }
 
@@ -94,6 +94,11 @@ nav a {
     padding: 10px 10px;
 }
 
+nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
 main {
     grid-area: mainy;
     padding: 10px;
@@ -165,7 +170,7 @@ a:focus {
 footer {
     grid-area: footy;
     background: #0A5027;
-    color: #CF7F1A;
+    color: white;
     padding: 20px;
     text-align: center;
 }

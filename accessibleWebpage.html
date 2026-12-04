@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Universal Design: Project 2</title>
+    <title>Accessible Design: Main Page</title>
     <link rel="stylesheet" href="css/accessibleWebpage.css">
 </head>
 <body>
+    <a class="skip-link" href="#maincontent">Skip to main content</a>
     <header>
         <h1>Accessible Design</h1>
     </header>
@@ -15,16 +16,17 @@
     <nav>
         <h2 class="sr-only">Main Navigation</h2>
         <ul>
+            <li><a href="accessibleWebpage.html" class="active">Main</a></li>
             <li><a href="UDWhat.html">What</a></li>
             <li><a href="UDWhy.html">Why</a></li>
             <li><a href="UDHow.html">How</a></li>
         </ul>
     </nav>
 
-    <main>
+    <main id="maincontent">
         <section id="main">
             <h2>Main Page</h2>
-            
+            <p>Welcome to the Accessible Design project! This website is dedicated to exploring the principles of universal design and how they can be applied to create more inclusive and user-friendly experiences for everyone. Navigate through the sections to learn about what accessible design is, why it's important, and how to implement it effectively.</p>
         </section>
     </main>
 
