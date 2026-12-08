@@ -58,8 +58,7 @@ footer {
     grid-template-columns: 1fr 1fr;
 
     grid-template-areas:
-        "heady heady"
-        "navvy navvy"
+        "heady navvy"
         "mainy mainy"
         "aside1 aside2"
         "footy footy";
@@ -75,6 +74,9 @@ header {
 nav {
     grid-area: navvy;
     background: #627B0E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 main {
@@ -110,12 +112,20 @@ footer {
 
 nav ul {
     display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-around;
+    flex-flow: column;
+    flex-direction: center;
+    text-align: center;
 }
 
 nav ul li {
     list-style: none;
+    color: white;
+}
+
+nav ul li a {
+    display: block;
+    text-align: center;
+    padding: 10px;
     color: white;
 }
 
